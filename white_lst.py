@@ -1,29 +1,29 @@
-#  2026-12-05 03:01:47
+#  2026-12-06 02:46:41
 
 white_lst = [
     'gxlive.snrtv.com',   # reserved
     'nlive.zjkgdcs.com:8572',   # reserved
     'nlive.zjkgdcs.com:8091',   # reserved
-    '218.84.12.186:8001',   # SPEED=13.37X
-    'ali-xwl.cztv.com',   # SPEED=13.30X
-    'live.jinchuanrmt.com:90',   # SPEED=9.43X
-    'ali-vl.cztv.com',   # SPEED=7.68X
-    'jwcdnqx.hebyun.com.cn',   # SPEED=6.85X
-    'ali-m-l.cztv.com:80',   # SPEED=6.17X
-    'live.zohi.tv',   # SPEED=6.06X
-    'ali-m-l.cztv.com',   # SPEED=6.01X
-    'srs.iyb983.cn:443',   # SPEED=5.69X
-    'live.zohi.tv:80',   # SPEED=5.37X
-    'srs.iyb983.cn',   # SPEED=5.12X
-    'hls-qhmh.lanzhousobey.cn',   # SPEED=4.93X
-    'play1-qk.nmtv.cn',   # SPEED=4.84X
-    'l.cztvcloud.com',   # SPEED=4.38X
-    'tencentplay.gztv.com',   # SPEED=4.12X
-    'shangyan-livod-cdn.cmsrict.com',   # SPEED=3.97X
-    'tencentplaybusiness.gztv.com',   # SPEED=3.13X
-    'live.metshop.top',   # SPEED=2.96X
-    'hlsal-ldvt.qing.mgtv.com',   # SPEED=2.93X
-    '182.150.115.21:8030',   # SPEED=2.90X
-    '221.7.175.154:8445',   # SPEED=2.17X
-    '8.134.101.151',   # SPEED=1.98X
+    '218.84.12.186:8001',   # SPEED=17.23X
+    'english-livetx.cgtn.com',   # SPEED=15.87X
+    'srs.iyb983.cn:443',   # SPEED=14.33X
+    '0472.org',   # SPEED=10.24X
+    'ali-vl.cztv.com',   # SPEED=9.96X
+    'live.jinchuanrmt.com:90',   # SPEED=9.01X
+    'hls-qhmh.lanzhousobey.cn',   # SPEED=8.32X
+    'l.cztvcloud.com',   # SPEED=7.43X
+    'ali-m-l.cztv.com:80',   # SPEED=6.71X
+    'ali-m-l.cztv.com',   # SPEED=6.38X
+    '8.134.101.151',   # SPEED=5.76X
+    'live.zohi.tv',   # SPEED=4.65X
+    '8.138.7.223',   # SPEED=4.57X
+    'live.zohi.tv:80',   # SPEED=4.43X
+    'tencentplay.gztv.com',   # SPEED=4.29X
+    'srs.iyb983.cn',   # SPEED=4.01X
+    'hlsal-ldvt.qing.mgtv.com',   # SPEED=3.93X
+    'play1-qk.nmtv.cn',   # SPEED=3.61X
+    'live.metshop.top',   # SPEED=3.18X
+    '182.150.115.21:8030',   # SPEED=2.63X
+    '221.7.175.154:8445',   # SPEED=2.31X
+    'livepull-tcyzb.sztv.com.cn',   # SPEED=1.91X
 ]
