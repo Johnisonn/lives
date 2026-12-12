@@ -1,31 +1,29 @@
-#  2026-12-11 11:23:15
+#  2026-12-12 11:20:13
 
 white_lst = [
     'gxlive.snrtv.com',   # reserved
     'nlive.zjkgdcs.com:8572',   # reserved
     'nlive.zjkgdcs.com:8091',   # reserved
-    '0472.org',   # SPEED=18.53X
-    'live.jinchuanrmt.com:90',   # SPEED=14.32X
-    'english-livetx.cgtn.com',   # SPEED=9.90X
-    'txmov2.a.kwimgs.com',   # SPEED=7.91X
-    'live.zohi.tv:80',   # SPEED=6.68X
-    'ali-m-l.cztv.com',   # SPEED=6.43X
-    'ali-vl.cztv.com',   # SPEED=5.40X
-    'jwcdnqx.hebyun.com.cn',   # SPEED=5.00X
-    'ali-m-l.cztv.com:80',   # SPEED=4.50X
-    'ali-xwl.cztv.com',   # SPEED=4.49X
-    'l.cztvcloud.com',   # SPEED=4.17X
-    'live.zohi.tv',   # SPEED=3.99X
-    'tencentplay.gztv.com',   # SPEED=3.81X
-    'tencentplaybusiness.gztv.com',   # SPEED=3.50X
-    '8.134.101.151',   # SPEED=3.46X
-    '120.76.248.139',   # SPEED=3.40X
-    'live.metshop.top',   # SPEED=3.12X
-    'play1-qk.nmtv.cn',   # SPEED=2.66X
-    '8.138.7.223',   # SPEED=2.58X
-    'hlsal-ldvt.qing.mgtv.com',   # SPEED=2.28X
-    '221.7.175.154:8445',   # SPEED=1.85X
-    'srs.iyb983.cn',   # SPEED=1.66X
-    'livepull-tcyzb.sztv.com.cn',   # SPEED=1.66X
-    'tv.zimtv.cn',   # SPEED=1.60X
+    '0472.org',   # SPEED=10.65X
+    'english-livetx.cgtn.com',   # SPEED=10.65X
+    'txmov2.a.kwimgs.com',   # SPEED=10.64X
+    'ali-vl.cztv.com',   # SPEED=9.73X
+    'ali-m-l.cztv.com:80',   # SPEED=6.16X
+    'ali-m-l.cztv.com',   # SPEED=5.79X
+    'live.jinchuanrmt.com:90',   # SPEED=5.21X
+    'live.zohi.tv',   # SPEED=5.15X
+    'live.zohi.tv:80',   # SPEED=4.89X
+    '8.134.101.151',   # SPEED=4.88X
+    'jwcdnqx.hebyun.com.cn',   # SPEED=4.60X
+    '120.76.248.139',   # SPEED=4.50X
+    'l.cztvcloud.com',   # SPEED=4.37X
+    'srs.iyb983.cn',   # SPEED=4.13X
+    '218.84.12.186:8001',   # SPEED=4.12X
+    '182.150.115.21:8030',   # SPEED=4.05X
+    'hlsal-ldvt.qing.mgtv.com',   # SPEED=3.75X
+    'tencentplaybusiness.gztv.com',   # SPEED=3.33X
+    'tencentplay.gztv.com',   # SPEED=3.23X
+    'srs.iyb983.cn:443',   # SPEED=3.23X
+    'play1-qk.nmtv.cn',   # SPEED=2.65X
+    '221.7.175.154:8445',   # SPEED=1.81X
 ]
