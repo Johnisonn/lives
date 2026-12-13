@@ -1,29 +1,28 @@
-#  2026-12-12 11:20:13
+#  2026-12-13 10:00:04
 
 white_lst = [
     'gxlive.snrtv.com',   # reserved
     'nlive.zjkgdcs.com:8572',   # reserved
     'nlive.zjkgdcs.com:8091',   # reserved
-    '0472.org',   # SPEED=10.65X
-    'english-livetx.cgtn.com',   # SPEED=10.65X
-    'txmov2.a.kwimgs.com',   # SPEED=10.64X
-    'ali-vl.cztv.com',   # SPEED=9.73X
-    'ali-m-l.cztv.com:80',   # SPEED=6.16X
-    'ali-m-l.cztv.com',   # SPEED=5.79X
-    'live.jinchuanrmt.com:90',   # SPEED=5.21X
-    'live.zohi.tv',   # SPEED=5.15X
-    'live.zohi.tv:80',   # SPEED=4.89X
-    '8.134.101.151',   # SPEED=4.88X
-    'jwcdnqx.hebyun.com.cn',   # SPEED=4.60X
-    '120.76.248.139',   # SPEED=4.50X
-    'l.cztvcloud.com',   # SPEED=4.37X
-    'srs.iyb983.cn',   # SPEED=4.13X
-    '218.84.12.186:8001',   # SPEED=4.12X
-    '182.150.115.21:8030',   # SPEED=4.05X
-    'hlsal-ldvt.qing.mgtv.com',   # SPEED=3.75X
-    'tencentplaybusiness.gztv.com',   # SPEED=3.33X
-    'tencentplay.gztv.com',   # SPEED=3.23X
-    'srs.iyb983.cn:443',   # SPEED=3.23X
-    'play1-qk.nmtv.cn',   # SPEED=2.65X
-    '221.7.175.154:8445',   # SPEED=1.81X
+    'english-livetx.cgtn.com',   # SPEED=14.40X
+    'txmov2.a.kwimgs.com',   # SPEED=9.92X
+    'ali-vl.cztv.com',   # SPEED=8.06X
+    'srs.iyb983.cn',   # SPEED=5.90X
+    'ali-xwl.cztv.com',   # SPEED=5.53X
+    'srs.iyb983.cn:443',   # SPEED=5.07X
+    'ali-m-l.cztv.com',   # SPEED=4.64X
+    'jwcdnqx.hebyun.com.cn',   # SPEED=4.52X
+    '8.138.7.223',   # SPEED=4.06X
+    'l.cztvcloud.com',   # SPEED=3.99X
+    '8.134.101.151',   # SPEED=3.94X
+    'play1-qk.nmtv.cn',   # SPEED=3.07X
+    'tencentplay.gztv.com',   # SPEED=3.02X
+    'tencentplaybusiness.gztv.com',   # SPEED=2.97X
+    'hlsal-ldvt.qing.mgtv.com',   # SPEED=2.72X
+    'live.zohi.tv:80',   # SPEED=2.67X
+    'live.metshop.top',   # SPEED=2.62X
+    'live.jinchuanrmt.com:90',   # SPEED=2.49X
+    'live.zohi.tv',   # SPEED=2.31X
+    '120.76.248.139',   # SPEED=1.80X
+    'livepull-tcyzb.sztv.com.cn',   # SPEED=1.59X
 ]
