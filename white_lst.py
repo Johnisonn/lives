@@ -1,29 +1,31 @@
-#  2026-12-19 23:28:41
+#  2026-12-20 23:41:43
 
 white_lst = [
     'gxlive.snrtv.com',   # reserved
     'nlive.zjkgdcs.com:8572',   # reserved
     'nlive.zjkgdcs.com:8091',   # reserved
-    '0472.org',   # SPEED=15.03X
-    'ali-vl.cztv.com',   # SPEED=11.56X
-    'jwcdnqx.hebyun.com.cn',   # SPEED=11.45X
-    'ali-xwl.cztv.com',   # SPEED=9.09X
-    'live.jinchuanrmt.com:90',   # SPEED=8.27X
-    'ali-m-l.cztv.com:80',   # SPEED=6.82X
-    'srs.iyb983.cn',   # SPEED=6.71X
-    'srs.iyb983.cn:443',   # SPEED=6.52X
-    'ali-m-l.cztv.com',   # SPEED=6.31X
-    'hlsal-ldvt.qing.mgtv.com',   # SPEED=5.26X
-    '8.134.101.151',   # SPEED=4.88X
-    'tencentplay.gztv.com',   # SPEED=4.35X
-    '8.138.7.223',   # SPEED=4.12X
-    'l.cztvcloud.com',   # SPEED=3.55X
-    '182.150.115.21:8030',   # SPEED=3.40X
-    'live.metshop.top',   # SPEED=3.13X
-    'play1-qk.nmtv.cn',   # SPEED=2.88X
-    'live.zohi.tv:80',   # SPEED=2.50X
-    'live.zohi.tv',   # SPEED=2.29X
-    '221.7.175.154:8445',   # SPEED=2.02X
-    'tv.zimtv.cn',   # SPEED=1.79X
-    'livepull-tcyzb.sztv.com.cn',   # SPEED=1.68X
+    'alimov2.a.kwimgs.com',   # SPEED=21.10X
+    'txmov2.a.kwimgs.com',   # SPEED=11.18X
+    'jwcdnqx.hebyun.com.cn',   # SPEED=8.83X
+    '0472.org',   # SPEED=8.80X
+    'live.jinchuanrmt.com:90',   # SPEED=7.29X
+    'ali-vl.cztv.com',   # SPEED=5.80X
+    'ali-m-l.cztv.com:80',   # SPEED=5.12X
+    'ali-m-l.cztv.com',   # SPEED=5.09X
+    'l.cztvcloud.com',   # SPEED=4.53X
+    'srs.iyb983.cn',   # SPEED=4.27X
+    '8.134.101.151',   # SPEED=4.17X
+    'live.zohi.tv:80',   # SPEED=3.89X
+    '112.27.5.218:9901',   # SPEED=3.58X
+    '120.76.248.139',   # SPEED=3.43X
+    '8.138.7.223',   # SPEED=3.16X
+    'tencentplay.gztv.com',   # SPEED=2.90X
+    '182.150.115.21:8030',   # SPEED=2.87X
+    'hlsal-ldvt.qing.mgtv.com',   # SPEED=2.81X
+    'live.metshop.top',   # SPEED=2.53X
+    'live.zohi.tv',   # SPEED=2.41X
+    'srs.iyb983.cn:443',   # SPEED=2.32X
+    'play1-qk.nmtv.cn',   # SPEED=2.02X
+    '221.7.175.154:8445',   # SPEED=1.65X
+    'tv.zimtv.cn',   # SPEED=1.51X
 ]
