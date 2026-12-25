@@ -1,27 +1,29 @@
-#  2026-12-25 01:15:48
+#  2026-12-26 01:14:23
 
 white_lst = [
     'gxlive.snrtv.com',   # reserved
     'nlive.zjkgdcs.com:8572',   # reserved
     'nlive.zjkgdcs.com:8091',   # reserved
-    'live.jinchuanrmt.com:90',   # SPEED=18.43X
-    '0472.org',   # SPEED=17.27X
-    'english-livetx.cgtn.com',   # SPEED=15.77X
-    'ali-vl.cztv.com',   # SPEED=10.37X
-    'txmov2.a.kwimgs.com',   # SPEED=9.31X
-    'ali-m-l.cztv.com:80',   # SPEED=7.72X
-    'jwcdnqx.hebyun.com.cn',   # SPEED=6.46X
-    'live.zohi.tv',   # SPEED=5.45X
-    'live.zohi.tv:80',   # SPEED=4.70X
-    'hlsal-ldvt.qing.mgtv.com',   # SPEED=4.64X
-    'ali-m-l.cztv.com',   # SPEED=4.59X
-    'srs.iyb983.cn:443',   # SPEED=4.24X
-    '8.138.7.223',   # SPEED=4.00X
-    'l.cztvcloud.com',   # SPEED=3.86X
-    '8.134.101.151',   # SPEED=3.78X
-    '120.76.248.139',   # SPEED=3.59X
-    'tencentplay.gztv.com',   # SPEED=3.16X
-    'srs.iyb983.cn',   # SPEED=3.15X
-    'play1-qk.nmtv.cn',   # SPEED=2.41X
-    '182.150.115.21:8030',   # SPEED=2.22X
+    '0472.org',   # SPEED=16.63X
+    'txmov2.a.kwimgs.com',   # SPEED=15.87X
+    'live.jinchuanrmt.com:90',   # SPEED=8.98X
+    'ali-vl.cztv.com',   # SPEED=8.96X
+    'jwcdnqx.hebyun.com.cn',   # SPEED=8.82X
+    'ali-m-l.cztv.com:80',   # SPEED=7.98X
+    'ali-m-l.cztv.com',   # SPEED=7.85X
+    'live.zohi.tv:80',   # SPEED=5.55X
+    'srs.iyb983.cn',   # SPEED=5.05X
+    'live.zohi.tv',   # SPEED=4.78X
+    'hlsal-ldvt.qing.mgtv.com',   # SPEED=4.65X
+    'srs.iyb983.cn:443',   # SPEED=3.49X
+    '8.138.7.223',   # SPEED=3.41X
+    'ali-xwl.cztv.com',   # SPEED=3.40X
+    '8.134.101.151',   # SPEED=3.36X
+    'play1-qk.nmtv.cn',   # SPEED=3.20X
+    'live.metshop.top',   # SPEED=3.16X
+    'tencentplay.gztv.com',   # SPEED=3.02X
+    '182.150.115.21:8030',   # SPEED=2.67X
+    'tencentplaybusiness.gztv.com',   # SPEED=2.66X
+    '120.76.248.139',   # SPEED=2.46X
+    'livepull-tcyzb.sztv.com.cn',   # SPEED=1.83X
 ]
