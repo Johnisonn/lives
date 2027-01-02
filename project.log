@@ -1,78 +1,78 @@
-2027-01-02 02:10:18-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
-2027-01-02 02:10:18-AM ==> |                                               【开始获取频道资源】                                             
-2027-01-02 02:10:18-AM ==> |                                     找到可用代理: https://gh-proxy.com/                                    
-2027-01-02 02:10:18-AM ==> |  https://gh-proxy.com/https://gh-proxy.com/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt请求失败，错误信息: 404 Client Error: Not Found for url: https://gh-proxy.com/https://gh-proxy.com/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt
-2027-01-02 02:10:18-AM ==> |  https://iptvindex.com/tv.txt请求失败，错误信息: 404 Client Error: Not Found for url: https://iptvindex.com/tv.txt
-2027-01-02 02:10:20-AM ==> |  https://gitee.com/mytv-android/iptv-api/raw/master/output/result.m3u请求失败，错误信息: 451 Client Error: Unavailable For Legal Reasons for url: https://gitee.com/mytv-android/iptv-api/raw/master/output/result.m3u
-2027-01-02 02:10:20-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/Johnisonn/lives/main/live.txt>获取频道 87 个(类内同名已去重)，获取url地址 179 个(未去重)！
-2027-01-02 02:10:20-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/Johnisonn/tvbox/main/Garter/live.txt>获取频道 409 个(类内同名已去重)，获取url地址 547 个(未去重)！
-2027-01-02 02:10:20-AM ==> |  https://live.izbds.com/tv/iptv4.txt请求失败，错误信息: HTTPSConnectionPool(host='live.izbds.com', port=443): Max retries exceeded with url: /tv/iptv4.txt (Caused by NameResolutionError("HTTPSConnection(host='live.izbds.com', port=443): Failed to resolve 'live.izbds.com' ([Errno -5] No address associated with hostname)"))
-2027-01-02 02:10:20-AM ==> |  从<https://live.zbds.top/tv/iptv6.m3u>获取频道 1 个(类内同名已去重)，获取url地址 1 个(未去重)！
-2027-01-02 02:10:20-AM ==> |  https://live.izbds.com/tv/iptv6.txt请求失败，错误信息: HTTPSConnectionPool(host='live.izbds.com', port=443): Max retries exceeded with url: /tv/iptv6.txt (Caused by NameResolutionError("HTTPSConnection(host='live.izbds.com', port=443): Failed to resolve 'live.izbds.com' ([Errno -5] No address associated with hostname)"))
-2027-01-02 02:10:20-AM ==> |  https://live.kilvn.com/iptv.m3u请求失败，错误信息: HTTPSConnectionPool(host='live.kilvn.com', port=443): Max retries exceeded with url: /iptv.m3u (Caused by NameResolutionError("HTTPSConnection(host='live.kilvn.com', port=443): Failed to resolve 'live.kilvn.com' ([Errno -5] No address associated with hostname)"))
-2027-01-02 02:10:21-AM ==> |  从<https://live.hacks.tools/tv/iptv4.txt>获取频道 302 个(类内同名已去重)，获取url地址 399 个(未去重)！
-2027-01-02 02:10:23-AM ==> |  从<http://8.138.7.223/live.txt>获取频道 1053 个(类内同名已去重)，获取url地址 1370 个(未去重)！
-2027-01-02 02:10:24-AM ==> |  从<http://cqitv.fh4u.org/iptv/20241126/gitv.txt>获取频道 27 个(类内同名已去重)，获取url地址 81 个(未去重)！
-2027-01-02 02:10:28-AM ==> |  http://rihou.cc:567/gggg.nzk请求失败，错误信息: HTTPConnectionPool(host='rihou.cc', port=567): Max retries exceeded with url: /gggg.nzk (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=567) at 0x7f6393312710>, 'Connection to rihou.cc timed out. (connect timeout=4)'))
-2027-01-02 02:10:32-AM ==> |  http://rihou.cc:555/gggg.nzk请求失败，错误信息: HTTPConnectionPool(host='rihou.cc', port=555): Max retries exceeded with url: /gggg.nzk (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=555) at 0x7f6393305ba0>, 'Connection to rihou.cc timed out. (connect timeout=4)'))
-2027-01-02 02:10:32-AM ==> |  从<http://kv.netsite.cc/tvlive>获取频道 0 个(类内同名已去重)，获取url地址 0 个(未去重)！
-2027-01-02 02:10:36-AM ==> |  http://ww.weidonglong.com/dsj.txt请求失败，错误信息: HTTPConnectionPool(host='ww.weidonglong.com', port=80): Max retries exceeded with url: /dsj.txt (Caused by ConnectTimeoutError(<HTTPConnection(host='ww.weidonglong.com', port=80) at 0x7f6393322f90>, 'Connection to ww.weidonglong.com timed out. (connect timeout=4)'))
-2027-01-02 02:10:36-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u>获取频道 82 个(类内同名已去重)，获取url地址 82 个(未去重)！
-2027-01-02 02:10:36-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/Kimentanm/aptv/refs/heads/master/m3u/iptv.m3u>获取频道 122 个(类内同名已去重)，获取url地址 122 个(未去重)！
-2027-01-02 02:10:36-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u>获取频道 607 个(类内同名已去重)，获取url地址 1619 个(未去重)！
-2027-01-02 02:10:36-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/%E4%B8%93%E5%8C%BA/%E2%99%AA%E4%BC%98%E8%B4%A8%E5%A4%AE%E8%A7%86.txt>获取频道 44 个(类内同名已去重)，获取url地址 1719 个(未去重)！
-2027-01-02 02:10:36-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/%E4%B8%93%E5%8C%BA/%E2%99%AA%E4%BC%98%E8%B4%A8%E5%8D%AB%E8%A7%86.txt>获取频道 46 个(类内同名已去重)，获取url地址 1790 个(未去重)！
-2027-01-02 02:10:37-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/merged_output.txt>获取频道 6 个(类内同名已去重)，获取url地址 6 个(未去重)！
-2027-01-02 02:10:37-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/SPX372928/MyIPTV/master/黑龙江PLTV移动CDN版.txt>获取频道 142 个(类内同名已去重)，获取url地址 209 个(未去重)！
-2027-01-02 02:10:37-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/SPX372928/MyIPTV/master/山东SNM移动CDN版.txt>获取频道 179 个(类内同名已去重)，获取url地址 293 个(未去重)！
-2027-01-02 02:10:37-AM ==> |  https://gh-proxy.com/https://raw.githubusercontent.com/yuanzl77/IPTV/main/live.m3u请求失败，错误信息: 404 Client Error: Not Found for url: https://gh-proxy.com/https://raw.githubusercontent.com/yuanzl77/IPTV/main/live.m3u
-2027-01-02 02:10:37-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u>获取频道 282 个(类内同名已去重)，获取url地址 304 个(未去重)！
-2027-01-02 02:10:37-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u>获取频道 123 个(类内同名已去重)，获取url地址 123 个(未去重)！
-2027-01-02 02:10:37-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/joevess/IPTV/main/sources/iptv_sources.m3u>获取频道 0 个(类内同名已去重)，获取url地址 0 个(未去重)！
-2027-01-02 02:10:37-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/joevess/IPTV/main/sources/home_sources.m3u>获取频道 0 个(类内同名已去重)，获取url地址 0 个(未去重)！
-2027-01-02 02:10:37-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/jisoypub/iptv/main/ipv4.m3u>获取频道 112 个(类内同名已去重)，获取url地址 176 个(未去重)！
-2027-01-02 02:10:37-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/jisoypub/iptv/main/ipv4_2.m3u>获取频道 85 个(类内同名已去重)，获取url地址 85 个(未去重)！
-2027-01-02 02:10:37-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/jisoypub/iptv/main/ipv6.m3u>获取频道 5 个(类内同名已去重)，获取url地址 76 个(未去重)！
-2027-01-02 02:10:37-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/jisoypub/iptv/main/ipv6_2.m3u>获取频道 0 个(类内同名已去重)，获取url地址 55 个(未去重)！
-2027-01-02 02:10:37-AM ==> |  https://gh-proxy.com/https://raw.githubusercontent.com/huang770101/my-iptv/main/IPTV-ipv4.m3u请求失败，错误信息: 404 Client Error: Not Found for url: https://gh-proxy.com/https://raw.githubusercontent.com/huang770101/my-iptv/main/IPTV-ipv4.m3u
-2027-01-02 02:10:37-AM ==> |  https://gh-proxy.com/https://raw.githubusercontent.com/huang770101/my-iptv/main/IPTV-ipv6.m3u请求失败，错误信息: 404 Client Error: Not Found for url: https://gh-proxy.com/https://raw.githubusercontent.com/huang770101/my-iptv/main/IPTV-ipv6.m3u
-2027-01-02 02:10:37-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/zbefine/iptv/main/iptv.m3u>获取频道 998 个(类内同名已去重)，获取url地址 1286 个(未去重)！
-2027-01-02 02:10:37-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u>获取频道 0 个(类内同名已去重)，获取url地址 58 个(未去重)！
-2027-01-02 02:10:37-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/9527xiao9527/iptv/main/iptv.txt>获取频道 156 个(类内同名已去重)，获取url地址 177 个(未去重)！
-2027-01-02 02:10:37-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/maitel2020/iptv-self-use/main/iptv.m3u>获取频道 63 个(类内同名已去重)，获取url地址 672 个(未去重)！
-2027-01-02 02:10:38-AM ==> |  https://gh-proxy.com/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt请求失败，错误信息: 404 Client Error: Not Found for url: https://gh-proxy.com/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt
-2027-01-02 02:10:38-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/qingwen07/awesome-iptv/main/tvbox_live_all.txt>获取频道 5066 个(类内同名已去重)，获取url地址 11550 个(未去重)！
-2027-01-02 02:10:38-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/ssili126/tv/main/itvlist.txt>获取频道 2 个(类内同名已去重)，获取url地址 6 个(未去重)！
-2027-01-02 02:10:38-AM ==> |  ----------------------------------------------------------------------------------------------------
-2027-01-02 02:10:38-AM ==> |                                 共从 42 个源地址中获取频道 9999 个，获取url地址 22985 个                               
-2027-01-02 02:10:38-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
-2027-01-02 02:10:38-AM ==> |                                              【开始对url地址去重】                                            
-2027-01-02 02:10:38-AM ==> |                                     共去除重复频道 927 个，去除重复url地址 2540 个                                   
-2027-01-02 02:10:38-AM ==> |                                     去重后剩余频道 9072 个，剩余url地址 20445 个                                   
-2027-01-02 02:10:38-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
-2027-01-02 02:10:38-AM ==> |                                          【按IP_VERSION筛选】:IPV4                                        
-2027-01-02 02:10:38-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
-2027-01-02 02:10:38-AM ==> |                                               【开始读入模板信息】                                             
-2027-01-02 02:10:38-AM ==> |                                         共提取模板中分类 15 个、频道 274 个                                       
-2027-01-02 02:10:38-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
-2027-01-02 02:10:38-AM ==> |                                           【开始匹配模板频道】:不匹配地方频道                                         
-2027-01-02 02:10:38-AM ==> |                                    共匹配到模板给定频道 216 个、url直播地址 8436 个                                   
-2027-01-02 02:10:38-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
-2027-01-02 02:10:38-AM ==> |                                             【开始抽取样本】:全部采集                                            
-2027-01-02 02:10:38-AM ==> |                                             共合并urls 506 个                                            
-2027-01-02 02:10:38-AM ==> |                                  采样urls名单已保存到文件 merged_urls_sample.py                                
-2027-01-02 02:10:38-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
-2027-01-02 02:10:38-AM ==> |                                        【开始流畅性抽样检测】:CORE_COUNT:4                                      
-2027-01-02 02:16:13-AM ==> |                                     抽样检测已完成！域名白名单已写入：white_lst.py                                    
-2027-01-02 02:16:13-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
-2027-01-02 02:16:13-AM ==> |                                        【开始按白名单顺序排序】:只保留白名单URLS                                       
-2027-01-02 02:16:13-AM ==> |                                    已按白名单地址完成排序(by_S)，共有白名单地址 514 个                                   
-2027-01-02 02:16:13-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
-2027-01-02 02:16:13-AM ==> |                                             【开始保存文件(.txt)】                                           
-2027-01-02 02:16:13-AM ==> |                       频道及url地址已保存在目录:【/home/runner/work/lives/lives/live.txt】文件中                     
-2027-01-02 02:16:13-AM ==> |                                        共保存频道 102 个、url地址 514 个                                       
-2027-01-02 02:16:13-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
-2027-01-02 02:16:13-AM ==> |                                             【开始保存文件(.m3u)】                                           
-2027-01-02 02:16:13-AM ==> |                       频道及url地址已保存在目录:【/home/runner/work/lives/lives/live.m3u】文件中                     
-2027-01-02 02:16:13-AM ==> |                                        共保存频道 102 个、url地址 514 个                                       
-2027-01-02 02:16:13-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
+2027-01-03 00:54:17-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
+2027-01-03 00:54:17-AM ==> |                                               【开始获取频道资源】                                             
+2027-01-03 00:54:18-AM ==> |                                     找到可用代理: https://gh-proxy.com/                                    
+2027-01-03 00:54:18-AM ==> |  https://gh-proxy.com/https://gh-proxy.com/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt请求失败，错误信息: 404 Client Error: Not Found for url: https://gh-proxy.com/https://gh-proxy.com/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt
+2027-01-03 00:54:18-AM ==> |  https://iptvindex.com/tv.txt请求失败，错误信息: 404 Client Error: Not Found for url: https://iptvindex.com/tv.txt
+2027-01-03 00:54:20-AM ==> |  https://gitee.com/mytv-android/iptv-api/raw/master/output/result.m3u请求失败，错误信息: 451 Client Error: Unavailable For Legal Reasons for url: https://gitee.com/mytv-android/iptv-api/raw/master/output/result.m3u
+2027-01-03 00:54:20-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/Johnisonn/lives/main/live.txt>获取频道 103 个(类内同名已去重)，获取url地址 516 个(未去重)！
+2027-01-03 00:54:20-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/Johnisonn/tvbox/main/Garter/live.txt>获取频道 400 个(类内同名已去重)，获取url地址 547 个(未去重)！
+2027-01-03 00:54:20-AM ==> |  https://live.izbds.com/tv/iptv4.txt请求失败，错误信息: HTTPSConnectionPool(host='live.izbds.com', port=443): Max retries exceeded with url: /tv/iptv4.txt (Caused by NameResolutionError("HTTPSConnection(host='live.izbds.com', port=443): Failed to resolve 'live.izbds.com' ([Errno -5] No address associated with hostname)"))
+2027-01-03 00:54:21-AM ==> |  从<https://live.zbds.top/tv/iptv6.m3u>获取频道 1 个(类内同名已去重)，获取url地址 1 个(未去重)！
+2027-01-03 00:54:21-AM ==> |  https://live.izbds.com/tv/iptv6.txt请求失败，错误信息: HTTPSConnectionPool(host='live.izbds.com', port=443): Max retries exceeded with url: /tv/iptv6.txt (Caused by NameResolutionError("HTTPSConnection(host='live.izbds.com', port=443): Failed to resolve 'live.izbds.com' ([Errno -5] No address associated with hostname)"))
+2027-01-03 00:54:21-AM ==> |  https://live.kilvn.com/iptv.m3u请求失败，错误信息: HTTPSConnectionPool(host='live.kilvn.com', port=443): Max retries exceeded with url: /iptv.m3u (Caused by NameResolutionError("HTTPSConnection(host='live.kilvn.com', port=443): Failed to resolve 'live.kilvn.com' ([Errno -5] No address associated with hostname)"))
+2027-01-03 00:54:21-AM ==> |  从<https://live.hacks.tools/tv/iptv4.txt>获取频道 302 个(类内同名已去重)，获取url地址 403 个(未去重)！
+2027-01-03 00:54:22-AM ==> |  从<http://8.138.7.223/live.txt>获取频道 1049 个(类内同名已去重)，获取url地址 1370 个(未去重)！
+2027-01-03 00:54:22-AM ==> |  从<http://cqitv.fh4u.org/iptv/20241126/gitv.txt>获取频道 27 个(类内同名已去重)，获取url地址 81 个(未去重)！
+2027-01-03 00:54:26-AM ==> |  http://rihou.cc:567/gggg.nzk请求失败，错误信息: HTTPConnectionPool(host='rihou.cc', port=567): Max retries exceeded with url: /gggg.nzk (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=567) at 0x7f30b7e66710>, 'Connection to rihou.cc timed out. (connect timeout=4)'))
+2027-01-03 00:54:30-AM ==> |  http://rihou.cc:555/gggg.nzk请求失败，错误信息: HTTPConnectionPool(host='rihou.cc', port=555): Max retries exceeded with url: /gggg.nzk (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=555) at 0x7f30b7e59a70>, 'Connection to rihou.cc timed out. (connect timeout=4)'))
+2027-01-03 00:54:31-AM ==> |  从<http://kv.netsite.cc/tvlive>获取频道 0 个(类内同名已去重)，获取url地址 0 个(未去重)！
+2027-01-03 00:54:47-AM ==> |  http://ww.weidonglong.com/dsj.txt请求失败，错误信息: 404 Client Error: Not Found for url: http://ww.weidonglong.com/dsj.txt
+2027-01-03 00:54:47-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u>获取频道 82 个(类内同名已去重)，获取url地址 82 个(未去重)！
+2027-01-03 00:54:47-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/Kimentanm/aptv/refs/heads/master/m3u/iptv.m3u>获取频道 122 个(类内同名已去重)，获取url地址 122 个(未去重)！
+2027-01-03 00:54:47-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u>获取频道 607 个(类内同名已去重)，获取url地址 1619 个(未去重)！
+2027-01-03 00:54:47-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/%E4%B8%93%E5%8C%BA/%E2%99%AA%E4%BC%98%E8%B4%A8%E5%A4%AE%E8%A7%86.txt>获取频道 44 个(类内同名已去重)，获取url地址 1719 个(未去重)！
+2027-01-03 00:54:47-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/%E4%B8%93%E5%8C%BA/%E2%99%AA%E4%BC%98%E8%B4%A8%E5%8D%AB%E8%A7%86.txt>获取频道 46 个(类内同名已去重)，获取url地址 1790 个(未去重)！
+2027-01-03 00:54:47-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/merged_output.txt>获取频道 6 个(类内同名已去重)，获取url地址 6 个(未去重)！
+2027-01-03 00:54:48-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/SPX372928/MyIPTV/master/黑龙江PLTV移动CDN版.txt>获取频道 142 个(类内同名已去重)，获取url地址 209 个(未去重)！
+2027-01-03 00:54:48-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/SPX372928/MyIPTV/master/山东SNM移动CDN版.txt>获取频道 179 个(类内同名已去重)，获取url地址 293 个(未去重)！
+2027-01-03 00:54:48-AM ==> |  https://gh-proxy.com/https://raw.githubusercontent.com/yuanzl77/IPTV/main/live.m3u请求失败，错误信息: 404 Client Error: Not Found for url: https://gh-proxy.com/https://raw.githubusercontent.com/yuanzl77/IPTV/main/live.m3u
+2027-01-03 00:54:48-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u>获取频道 277 个(类内同名已去重)，获取url地址 304 个(未去重)！
+2027-01-03 00:54:48-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u>获取频道 123 个(类内同名已去重)，获取url地址 123 个(未去重)！
+2027-01-03 00:54:48-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/joevess/IPTV/main/sources/iptv_sources.m3u>获取频道 0 个(类内同名已去重)，获取url地址 0 个(未去重)！
+2027-01-03 00:54:48-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/joevess/IPTV/main/sources/home_sources.m3u>获取频道 0 个(类内同名已去重)，获取url地址 0 个(未去重)！
+2027-01-03 00:54:49-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/jisoypub/iptv/main/ipv4.m3u>获取频道 112 个(类内同名已去重)，获取url地址 176 个(未去重)！
+2027-01-03 00:54:49-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/jisoypub/iptv/main/ipv4_2.m3u>获取频道 85 个(类内同名已去重)，获取url地址 85 个(未去重)！
+2027-01-03 00:54:49-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/jisoypub/iptv/main/ipv6.m3u>获取频道 5 个(类内同名已去重)，获取url地址 76 个(未去重)！
+2027-01-03 00:54:49-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/jisoypub/iptv/main/ipv6_2.m3u>获取频道 0 个(类内同名已去重)，获取url地址 55 个(未去重)！
+2027-01-03 00:54:49-AM ==> |  https://gh-proxy.com/https://raw.githubusercontent.com/huang770101/my-iptv/main/IPTV-ipv4.m3u请求失败，错误信息: 404 Client Error: Not Found for url: https://gh-proxy.com/https://raw.githubusercontent.com/huang770101/my-iptv/main/IPTV-ipv4.m3u
+2027-01-03 00:54:49-AM ==> |  https://gh-proxy.com/https://raw.githubusercontent.com/huang770101/my-iptv/main/IPTV-ipv6.m3u请求失败，错误信息: 404 Client Error: Not Found for url: https://gh-proxy.com/https://raw.githubusercontent.com/huang770101/my-iptv/main/IPTV-ipv6.m3u
+2027-01-03 00:54:49-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/zbefine/iptv/main/iptv.m3u>获取频道 998 个(类内同名已去重)，获取url地址 1286 个(未去重)！
+2027-01-03 00:54:50-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u>获取频道 0 个(类内同名已去重)，获取url地址 58 个(未去重)！
+2027-01-03 00:54:50-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/9527xiao9527/iptv/main/iptv.txt>获取频道 156 个(类内同名已去重)，获取url地址 177 个(未去重)！
+2027-01-03 00:54:50-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/maitel2020/iptv-self-use/main/iptv.m3u>获取频道 63 个(类内同名已去重)，获取url地址 672 个(未去重)！
+2027-01-03 00:54:50-AM ==> |  https://gh-proxy.com/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt请求失败，错误信息: 404 Client Error: Not Found for url: https://gh-proxy.com/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt
+2027-01-03 00:54:51-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/qingwen07/awesome-iptv/main/tvbox_live_all.txt>获取频道 5066 个(类内同名已去重)，获取url地址 11550 个(未去重)！
+2027-01-03 00:54:51-AM ==> |  从<https://gh-proxy.com/https://raw.githubusercontent.com/ssili126/tv/main/itvlist.txt>获取频道 2 个(类内同名已去重)，获取url地址 6 个(未去重)！
+2027-01-03 00:54:51-AM ==> |  ----------------------------------------------------------------------------------------------------
+2027-01-03 00:54:51-AM ==> |                                 共从 42 个源地址中获取频道 9997 个，获取url地址 23326 个                               
+2027-01-03 00:54:51-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
+2027-01-03 00:54:51-AM ==> |                                              【开始对url地址去重】                                            
+2027-01-03 00:54:51-AM ==> |                                     共去除重复频道 927 个，去除重复url地址 2882 个                                   
+2027-01-03 00:54:51-AM ==> |                                     去重后剩余频道 9070 个，剩余url地址 20444 个                                   
+2027-01-03 00:54:51-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
+2027-01-03 00:54:51-AM ==> |                                          【按IP_VERSION筛选】:IPV4                                        
+2027-01-03 00:54:51-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
+2027-01-03 00:54:51-AM ==> |                                               【开始读入模板信息】                                             
+2027-01-03 00:54:51-AM ==> |                                         共提取模板中分类 15 个、频道 274 个                                       
+2027-01-03 00:54:51-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
+2027-01-03 00:54:51-AM ==> |                                           【开始匹配模板频道】:不匹配地方频道                                         
+2027-01-03 00:54:51-AM ==> |                                    共匹配到模板给定频道 216 个、url直播地址 8435 个                                   
+2027-01-03 00:54:51-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
+2027-01-03 00:54:51-AM ==> |                                             【开始抽取样本】:全部采集                                            
+2027-01-03 00:54:51-AM ==> |                                             共合并urls 505 个                                            
+2027-01-03 00:54:51-AM ==> |                                  采样urls名单已保存到文件 merged_urls_sample.py                                
+2027-01-03 00:54:51-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
+2027-01-03 00:54:51-AM ==> |                                        【开始流畅性抽样检测】:CORE_COUNT:4                                      
+2027-01-03 01:00:22-AM ==> |                                     抽样检测已完成！域名白名单已写入：white_lst.py                                    
+2027-01-03 01:00:22-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
+2027-01-03 01:00:22-AM ==> |                                        【开始按白名单顺序排序】:只保留白名单URLS                                       
+2027-01-03 01:00:22-AM ==> |                                    已按白名单地址完成排序(by_S)，共有白名单地址 593 个                                   
+2027-01-03 01:00:22-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
+2027-01-03 01:00:22-AM ==> |                                             【开始保存文件(.txt)】                                           
+2027-01-03 01:00:22-AM ==> |                       频道及url地址已保存在目录:【/home/runner/work/lives/lives/live.txt】文件中                     
+2027-01-03 01:00:22-AM ==> |                                        共保存频道 102 个、url地址 593 个                                       
+2027-01-03 01:00:22-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
+2027-01-03 01:00:22-AM ==> |                                             【开始保存文件(.m3u)】                                           
+2027-01-03 01:00:22-AM ==> |                       频道及url地址已保存在目录:【/home/runner/work/lives/lives/live.m3u】文件中                     
+2027-01-03 01:00:22-AM ==> |                                        共保存频道 102 个、url地址 593 个                                       
+2027-01-03 01:00:22-AM ==> |  ————————————————————————————————————————————————————————————————————————————————————————————————————
